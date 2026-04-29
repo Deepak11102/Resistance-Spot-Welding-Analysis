@@ -1,7 +1,3 @@
-Original file is located at
-    https://colab.research.google.com/drive/1NXp8tFk5vbdCRp_t-JUq-1_P5cC3Hbp3
-"""
-
 import os
 import pandas as pd
 import torch
